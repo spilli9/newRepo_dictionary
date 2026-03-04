@@ -1,0 +1,31 @@
+{
+    "The Dark Knight": {
+        "genre": "Action",
+        "director": "Christopher",
+        "release_date": "2008",
+        "actors": [
+            "Christian",
+            "Heath",
+            "AAron"
+        ]
+    },
+    "Inception": {
+        "genre": "Sci-Fi",
+        "director": "Christopher",
+        "release_date": "Leonardo, Joseph",
+        "actors": [
+            "Leonardo",
+            "Joseph"
+        ]
+    },
+    "Pulp Fiction": {
+        "genre": "Crime",
+        "director": "Quentin Tarantino",
+        "release_date": "1998",
+        "actors": [
+            "John Travolta",
+            "Samuel L. Jackson",
+            "Uma Thurman"
+        ]
+    }
+}
